@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Runtime data (yours stays on your machine)
+himeai/config.json
+himeai/config.json.tmp
+himeai/ollama.log
+himeai/database/*.db
+himeai/database/*.db-wal
+himeai/database/*.db-shm
+himeai/personalities/custom/*.json
